@@ -1,0 +1,56 @@
+# Unity generated folders
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+/.utmp/
+/.cursor/
+
+# IDE/editor files
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity crash/debug output
+sysinfo.txt
+*.stackdump
+
+# Builds and packages
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Cache and temporary artifacts
+/.gradle/
+/gradleOut/
+/ExportedObj/
+/consulo/
+
+# Secrets/local environment
+.env
+*.keystore
+*.p12
+*.mobileprovision

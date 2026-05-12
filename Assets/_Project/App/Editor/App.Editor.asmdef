@@ -1,0 +1,25 @@
+{
+  "name": "ARPlitka.App.Editor",
+  "rootNamespace": "ARPlitka.App.Editor",
+  "references": [
+    "ARPlitka.App",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems",
+    "Unity.XR.Management",
+    "Unity.XR.Management.Editor",
+    "UnityEditor.Android.Extensions",
+    "Unity.XR.CoreUtils",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

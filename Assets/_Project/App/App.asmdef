@@ -1,0 +1,25 @@
+{
+  "name": "ARPlitka.App",
+  "rootNamespace": "ARPlitka.App",
+  "references": [
+    "ARPlitka.Shared",
+    "ARPlitka.Paving",
+    "ARPlitka.Fence",
+    "ARPlitka.Catalog",
+    "ARPlitka.Pricing",
+    "ARPlitka.Capture",
+    "ARPlitka.Infrastructure",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ARPlitka.Infrastructure",
+  "rootNamespace": "ARPlitka.Infrastructure",
+  "references": [
+    "ARPlitka.Shared",
+    "ARPlitka.Capture",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

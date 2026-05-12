@@ -1,0 +1,16 @@
+{
+  "name": "ARPlitka.Fence",
+  "rootNamespace": "ARPlitka.Features.Fence",
+  "references": [
+    "ARPlitka.Shared"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

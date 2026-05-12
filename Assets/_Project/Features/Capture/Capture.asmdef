@@ -1,0 +1,16 @@
+{
+  "name": "ARPlitka.Capture",
+  "rootNamespace": "ARPlitka.Features.Capture",
+  "references": [
+    "ARPlitka.Shared"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}
